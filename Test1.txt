@@ -1,0 +1,3 @@
+Passo 1. Criar o arquivo index.html
+Passo 2. Começar a escrever o código
+Passo 3. Inserir uma imagem
